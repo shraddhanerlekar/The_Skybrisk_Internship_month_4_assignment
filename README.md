@@ -1,108 +1,58 @@
 # The_Skybrisk_Internship_month_4_assignment
 
-# 🎬 Movie Recommendation System (Content-Based)
+# 🎬 Content-Based Movie Recommendation System
 
-## 📌 Project Overview
+A machine learning recommendation engine built using TMDB movie metadata, CountVectorizer, and Cosine Similarity. The system recommends movies based on genres, keywords, cast, and descriptions.
 
-This project is a **Content-Based Movie Recommendation System** built using the TMDB 5000 dataset.
-It recommends movies similar to a given movie based on features like **genres, keywords, cast, crew, and overview**.
+## Tech Stack
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- Streamlit
+- Pickle
 
----
+## Features
+✔ Content-Based Filtering  
+✔ Text Vectorization  
+✔ Cosine Similarity Matching  
+✔ Top-5 Movie Recommendations  
+✔ Interactive Streamlit UI
 
-## 🎯 Objective
+## Overview
+This project builds a content-based movie recommendation engine using the TMDB 5000 Movie Dataset. The system recommends movies based on similarity of genres, cast, keywords, and movie descriptions.
 
-To build a system that suggests movies based on user preferences using **text similarity (NLP techniques)**.
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- Streamlit
+- Pickle
 
----
+## Features
+- Data Cleaning and Preprocessing
+- Feature Engineering using movie metadata
+- Text Vectorization with CountVectorizer
+- Cosine Similarity based recommendations
+- Interactive Streamlit User Interface
 
-## 📂 Dataset
+## Example Recommendation
 
-* TMDB 5000 Movies Dataset
-* TMDB 5000 Credits Dataset
+Input:
+Avatar
 
----
+Output:
+- Aliens vs Predator: Requiem
+- Ender's Game
+- Battle: Los Angeles
+- Apollo 18
+- Jupiter Ascending
 
-## ⚙️ Technologies Used
+## Run Application
 
-* Python 🐍
-* Pandas
-* NumPy
-* Scikit-learn
-* NLP (CountVectorizer)
-
----
-
-## 🛠️ Project Workflow
-
-### 1️⃣ Data Cleaning
-
-* Merged movies and credits datasets
-* Removed unnecessary columns
-* Handled missing values
-
-### 2️⃣ Feature Engineering
-
-* Extracted important features:
-
-  * Genres
-  * Keywords
-  * Cast
-  * Crew (Director)
-  * Overview
-* Combined all features into a single column called **"tags"**
-
-### 3️⃣ Text Processing
-
-* Converted text to lowercase
-* Removed spaces between words
-
-### 4️⃣ Vectorization
-
-* Used **CountVectorizer** to convert text into numerical form
-
-### 5️⃣ Similarity Calculation
-
-* Used **Cosine Similarity** to find similarity between movies
-
-### 6️⃣ Recommendation System
-
-* Built a function that recommends **Top 5 similar movies**
-
----
-
-## 💡 Example
-
-```python
-recommend('Avatar')
-```
-
-### Output:
-
-* Aliens
-* Moonraker
-* Alien
-* Alien³
-* Silent Running
-
----
-
-## 📊 Key Features
-
-✔ Content-based filtering
-✔ NLP-based text similarity
-✔ Fast movie recommendations
-✔ Clean and simple implementation
-
----
-
-## 🚀 Future Improvements
-
-* Add web app using Streamlit
-* Include movie posters
-* Improve recommendations using TF-IDF
-* Deploy as a web application
-
----
+```bash
+streamlit run app/app.py
 
 ## ⭐ Conclusion
 
